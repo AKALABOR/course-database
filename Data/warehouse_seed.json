@@ -136,7 +136,7 @@
       "Sku": "LF-PNT-WHT",
       "ProductName": "Фарба інтер'єрна акрилова 10 л",
       "CategoryId": 3,
-      "Unit": "відро",
+      "Unit": "каністра",
       "UnitPrice": 1250.0
     },
     {
@@ -168,7 +168,7 @@
       "Sku": "KR-SCR-353",
       "ProductName": "Саморіз по металу 3.5х35 (1000 шт)",
       "CategoryId": 5,
-      "Unit": "пачка",
+      "Unit": "упак",
       "UnitPrice": 210.0
     },
     {

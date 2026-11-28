@@ -316,4 +316,5 @@ d:\Универ\ТПАБ\Курсова робота\WarehouseCourseApp\obj\Debu
 d:\Универ\ТПАБ\Курсова робота\WarehouseCourseApp\obj\Debug\net10.0\staticwebassets.development.json
 d:\Универ\ТПАБ\Курсова робота\WarehouseCourseApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 d:\Универ\ТПАБ\Курсова робота\WarehouseCourseApp\obj\Debug\net10.0\swae.build.ex.cache
-D:\Универ\ТПАБ\Курсова робота\WarehouseCourseApp\obj\Debug\net10.0\compressed\nv1483m2es-{0}-i4784c4rjs-i4784c4rjs.gz
+D:\Универ\ТПАБ\Курсова робота\WarehouseCourseApp\obj\Debug\net10.0\WarehouseCourseApp.sourcelink.json
+D:\Универ\ТПАБ\Курсова робота\WarehouseCourseApp\obj\Debug\net10.0\compressed\nv1483m2es-{0}-o07muoxaiu-o07muoxaiu.gz
